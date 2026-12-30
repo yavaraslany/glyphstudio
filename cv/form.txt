@@ -1,0 +1,352 @@
+ <section id="con-form-email">
+              <form action="/contactus/#wpcf7-f11623-p2539-o1" method="post" class="wpcf7-form init"
+                aria-label="فرم تماس" novalidate="novalidate" data-status="init">
+                <div style="display: none;">
+                  <input type="hidden" name="_wpcf7" value="11623">
+                  <input type="hidden" name="_wpcf7_version" value="5.7.7">
+                  <input type="hidden" name="_wpcf7_locale" value="fa_IR">
+                  <input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f11623-p2539-o1">
+                  <input type="hidden" name="_wpcf7_container_post" value="2539">
+                  <input type="hidden" name="_wpcf7_posted_data_hash" value="">
+                </div>
+                <div class="con-name-email">
+                  <div class="con-name">
+                    <p class="titels-form">نام</p>
+                    <p><span class="wpcf7-form-control-wrap" data-name="your-name"><input size="40" checked="40"
+                          class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required input-style"
+                          aria-required="true" aria-invalid="false" value="" type="text" name="your-name"></span>
+                    </p>
+                  </div>
+                  <div class="con-email">
+                    <p class="titels-form">ایمیل</p>
+                    <p><span class="wpcf7-form-control-wrap" data-name="your-email"><input size="40"
+                          class="wpcf7-form-control wpcf7-text wpcf7-email wpcf7-validates-as-required wpcf7-validates-as-email input-style"
+                          aria-required="true" aria-invalid="false" value="" type="email" name="your-email"></span>
+                    </p>
+                  </div>
+                </div>
+                <p class="titels-form">موضوع</p>
+                <p><span class="wpcf7-form-control-wrap" data-name="your-subject"><input size="90"
+                      class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required input-style" aria-required="true"
+                      aria-invalid="false" value="" type="text" name="your-subject"></span>
+                </p>
+                <p class="titels-form">پیام شما</p>
+                <p><span class="wpcf7-form-control-wrap" data-name="your-message"><textarea cols="88" rows="10"
+                      class="wpcf7-form-control wpcf7-textarea input-style-2" aria-invalid="false"
+                      name="your-message"></textarea></span>
+                </p>
+                <p class="titels-form">کد امنیتی را وارد کنید</p>
+                <p><input type="hidden" name="_wpcf7_captcha_challenge_captcha-609" value="1407067216"><img
+                    class="wpcf7-form-control wpcf7-captchac wpcf7-captcha-captcha-609 " width="72" height="24"
+                    alt="captcha" src="https://www.mankan.me/wp-content/uploads/wpcf7_captcha/1407067216.png"><span
+                    class="wpcf7-form-control-wrap " data-name="captcha-609"><input size="40"
+                      class="wpcf7-form-control wpcf7-captchar input-style" autocomplete="off" aria-invalid="false"
+                      value="" type="text" name="captcha-609"></span>
+                </p>
+                <p><input class="wpcf7-form-control has-spinner wpcf7-submit " id="submit-2" type="submit"
+                    value="ارسال"><span class="wpcf7-spinner"></span>
+                </p>
+                <div class="wpcf7-response-output" aria-hidden="true"></div>
+              </form>
+
+            </section>
+
+            <div class="container">
+              <!-- <div class="text">Responsive Contact us Form</div> -->
+              <form action="#">
+                 <div class="form-row">
+                    <div class="input-data">
+                       <input type="text" required>
+                       <!-- <div class="underline"></div> -->
+                       <!-- <label for="">نام</label> -->
+                       <p class="titels-form">نام</p>
+                    </div>
+                    <div class="input-data">
+                       <input type="text" required>
+                       <div class="underline"></div>
+                       <label for="">ایمیل</label>
+                    </div>
+                 </div>
+                 <div class="form-row">
+                    <div class="input-data">
+                       <input type="text" required>
+                       <div class="underline"></div>
+                       <label for="">موضوع</label>
+                    </div>
+                    <!-- <div class="input-data">
+                       <input type="text" required>
+                       <div class="underline"></div>
+                       <label for="">Website Name</label>
+                    </div> -->
+                 </div>
+                 <div class="form-row">
+                    <div class="input-data textarea">
+                       <textarea rows="8" cols="80" required></textarea>
+                       <br />
+                       <div class="underline"></div>
+                       <label for="">پیام شما</label>
+                       <br />
+                       <div class="form-row submit-btn">
+                          <div class="input-data">
+                             <div class="inner"></div>
+                             <input type="submit" value="ارسال">
+                          </div>
+                       </div>
+                    </div>
+                 </div>
+              </form>
+           </div>
+
+
+
+
+
+
+
+
+
+
+.con-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    width: 100%;
+}
+
+.social {
+    margin-top: 200px;
+}
+
+.con-social {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.titel-social {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 3px;
+    text-align: right;
+    color: #747474;
+}
+
+#con-form-email {
+    background-color: #efefef;
+    border: 2px #fff solid;
+    border-radius: 25px;
+    padding: 40px 30px;
+    height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 25px;
+
+}
+
+
+.con-name-email {
+    display: flex;
+    justify-content: space-between;
+}
+
+.con-email {
+    margin-right: 38px;
+}
+
+.titels-form {
+    margin: 10px 0;
+}
+
+.input-style {
+    border: none;
+    border-radius: 50px;
+    height: 25px;
+}
+
+.input-style-2 {
+    border: none;
+    border-radius: 15px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* @import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  outline: none;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+} */
+/* body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(115deg, #56d8e4 10%, #9f01ea 90%);
+} */
+.container{
+  max-width: 800px;
+  width: 800px;
+  padding: 25px 40px 10px 40px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+  background-color: #efefef;
+    border: 2px #fff solid;
+    border-radius: 25px;
+    padding: 40px 30px;
+    height: 550px;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    margin-right: 25px;
+}
+.container .text{
+  text-align: center;
+  font-size: 35px;
+  font-weight: 600;
+  /* background: -webkit-linear-gradient(right, #56d8e4, #9f01ea, #56d8e4, #9f01ea); */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.container form{
+  padding: 30px 0 0 0;
+}
+.container form .form-row{
+  display: flex;
+  margin: 32px 0;
+}
+form .form-row .input-data{
+  width: 100%;
+  height: 40px;
+  margin: 0 20px;
+  position: relative;
+}
+form .form-row .textarea{
+  height: 70px;
+}
+.input-data input,
+.textarea textarea{
+  display: block;
+  width: 100%;
+  height: 100%;
+  font-size: 17px;
+   border: none;
+    border-radius: 50px;
+    /* height: 25px; */
+}
+.input-data input:focus ~ label, .textarea textarea:focus ~ label,
+.input-data input:valid ~ label, .textarea textarea:valid ~ label{
+  transform: translateY(-20px);
+  font-size: 14px;
+  color: #3498db;
+}
+.textarea textarea{
+  resize: none;
+  padding-top: 10px;
+}
+.input-data label{
+  position: absolute;
+  pointer-events: none;
+  bottom: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+.textarea label{
+  width: 100%;
+  bottom: 40px;
+  background: #fff;
+}
+.input-data .underline{
+  position: absolute;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+}
+.input-data .underline:before{
+  position: absolute;
+  content: "";
+  height: 2px;
+  width: 100%;
+  background: #3498db;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+.input-data input:focus ~ .underline:before,
+.input-data input:valid ~ .underline:before,
+.textarea textarea:focus ~ .underline:before,
+.textarea textarea:valid ~ .underline:before{
+  transform: scale(1);
+}
+.submit-btn .input-data{
+  overflow: hidden;
+  height: 45px!important;
+  width: 25%!important;
+}
+.submit-btn .input-data .inner{
+  height: 100%;
+  width: 300%;
+  position: absolute;
+  left: -100%;
+  /* background: -webkit-linear-gradient(right, #56d8e4, #9f01ea, #56d8e4, #9f01ea); */
+  transition: all 0.4s;
+}
+.submit-btn .input-data:hover .inner{
+  left: 0;
+}
+.submit-btn .input-data input{
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 700px) {
+  .container .text{
+    font-size: 30px;
+  }
+  .container form{
+    padding: 10px 0 0 0;
+  }
+  .container form .form-row{
+    display: block;
+  }
+  form .form-row .input-data{
+    margin: 35px 0!important;
+  }
+  .submit-btn .input-data{
+    width: 40%!important;
+  }
+}
+
+
+
+
+
+
+
+
+
+

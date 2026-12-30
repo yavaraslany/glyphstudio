@@ -1,0 +1,782 @@
+@font-face {
+    font-family: 'iransansxv';
+    src: url('https://www.glyphstudio.ir/fonts/IRANSansXV.woff') format('woff-variations'),
+    /* will be the standard and works in Safari now */
+    url('https://www.glyphstudio.ir/fonts/IRANSansXV.woff') format('woff');
+    /* for the other supporting browsers */
+    font-weight: 100 1000;
+    font-display: fallback;
+
+}
+
+@font-face {
+    font-family: iransansx;
+    src: url('https://www.glyphstudio.ir/fonts/IRANSansX-Regular.woff.woff') format('woff');
+}
+@font-face {
+    font-family: iransansx;
+    src: url('https://www.glyphstudio.ir/fonts/IRANSansX-Bold.woff') format('woff');
+    font-weight: 700;
+}
+        
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: iransansxv;
+        }
+        
+        li {
+            list-style-type: none
+        }
+        
+        body {
+            font-family: iransansxv;
+            background-color: #F4F4F4;
+         /*overflow-x: hidden;*/
+        }
+        
+        hr {
+            border: 0.3px dashed #e1e1e1;
+            position: relative;
+        }
+        
+        a {
+            text-decoration: none;
+            color: #000;
+        }
+        /* -----------------------بخش هدر--------------------- */
+        
+        .container-header {
+            background-color: #E7E7E3;
+            width: 100%;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+        }
+        
+        .con-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            align-content: center;
+            width: 50%;
+        }
+        
+        .logo-header {
+            width: 130px;
+        }
+        
+        .con-header ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+        }
+        
+        .con-header ul li {
+            margin-left: 20px;
+        }
+        
+        .icon-menu-ham {
+            display: none !important;
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 600, 'GRAD' 0, 'opsz'20;
+            color: #2e2e2e;
+            font-size: 30px !important;
+        }
+        /* --------------------------------------------
+منو 2
+------------------------------------------------- */
+        
+        .calc-title-2 {
+            margin-bottom: 10px;
+            font-size: 22px;
+            font-weight: 700;
+            margin-right: 30px;
+            color: #353535;
+            padding: 20px 0;
+            padding-right: 15px;
+        }
+        
+        .overlay {
+            width: 0px;
+            background-color: #ffbf00;
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            overflow-x: hidden;
+            transition: 0.5s;
+            z-index: 85;
+        }
+        
+        .line-overlay-2:hover {
+            background-color: #3B3B3B;
+        }
+        
+        #con-menu-2 {
+            display: none;
+            /* margin: 50px 30px 0 0; */
+        }
+        
+        .icon-menu-2 {
+            width: 40px;
+        }
+        
+        .btn-close-menu {
+            font-size: 50px;
+            margin: 30px 45px 0 0;
+        }
+        /* ----------------------------body----------------------- */
+        
+        main {
+            width: 50%;
+            margin: 0 auto;
+        }
+        /* ------------بخش عنوان---------- */
+        
+        #container-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            align-content: center;
+        }
+        
+        .con-title {
+            width: 50%;
+        }
+        
+        .con-title h1 {
+            font-weight: 900;
+            font-size: 50px;
+            color: #4D4D4D;
+        }
+        
+        .con-title h2 {
+            font-size: 30px;
+        }
+        
+        .con-title p {
+            text-align: justify;
+        }
+        
+        .con-img-title {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            align-content: center;
+            flex-direction: column;
+            margin-top: 20px;
+            width: 50%;
+            height: 500px;
+        }
+        
+        .bak-yallow {
+            background-color: #ffbf00;
+            width: 50%;
+            height: 100%;
+            position: relative;
+        }
+        
+        .img-part-title {
+            z-index: 25;
+            margin-top: 100px;
+            width: 70%;
+        }
+        
+        .img-part-title-2 {
+            z-index: 20;
+            position: absolute;
+            margin-top: 400px;
+            margin-left: 50px;
+            width: 35%;
+        }
+        /* ------------بخش آیکون ها--------- */
+        
+        .container-tab-icon {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            align-content: center;
+            margin-top: 120px;
+            margin-bottom: 50px;
+            background-color: #ffffff;
+            padding: 40px 40px;
+            box-shadow: 0 1px 9px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+        }
+        
+        .con-tab-icon {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            flex-direction: column;
+        }
+        
+        .con-tab-icon p {
+            color: #999;
+            margin-top: 10px;
+            text-align: center;
+        }
+        /* ------------درباره ما ----------- */
+        
+        #container-about {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            align-content: center;
+            margin-top: 100px;
+            margin-bottom: 100px;
+            position: relative;
+        }
+        
+        .con-img-about {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            align-content: center;
+            flex-direction: column;
+            width: 50%;
+        }
+        
+        .con-about {
+            width: 50%;
+        }
+        
+        .con-about h2 {
+            font-weight: 900;
+            font-size: 35px;
+            color: #4D4D4D;
+        }
+        
+        .con-about p {
+            text-align: justify;
+        }
+        
+        .img-part-about {
+            z-index: 25;
+            margin-left: 20px;
+            width: 80%;
+        }
+        
+        .button-1 button {
+            background-color: #ffbf00;
+            padding: 4px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 18px;
+            font-family: iransansxv;
+            font-weight: 700;
+            float: left;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+        
+        .img-part-about-2 {
+            z-index: 20;
+            position: absolute;
+            margin-top: 140px;
+            margin-right: -490px;
+            width: 35%;
+        }
+        /* ------------پشتیبانی و مشاوره----------- */
+        
+        #container-Support {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            align-content: center;
+            position: relative;
+            margin-top: 100px;
+            margin-bottom: 100px;
+        }
+        
+        .con-img-Support {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            align-content: center;
+            flex-direction: column;
+            width: 50%;
+        }
+        
+        .con-Support {
+            width: 50%;
+        }
+        
+        .con-Support h2 {
+            font-weight: 900;
+            font-size: 35px;
+            color: #4D4D4D;
+        }
+        
+        .con-Support p {
+            text-align: justify;
+        }
+        
+        .img-part-Support {
+            z-index: 25;
+            margin-right: 20px;
+            width: 90%;
+        }
+        
+        .button-1 button {
+            background-color: #ffbf00;
+            padding: 4px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 18px;
+            font-family: iransansxv;
+            font-weight: 700;
+            float: left;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+        
+        .img-part-Support-2 {
+            z-index: 20;
+            position: absolute;
+            margin-top: 140px;
+            margin-left: -286px;
+            width: 50%;
+        }
+        /* ------------پلن قیمت ها---------- */
+        
+        .container-Basic-plan {
+            margin-top: 100px;
+            margin-bottom: 100px;
+        }
+        
+        .Basic-plan {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            margin-top: 20px;
+        }
+        
+        .con-Basic-plan {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            align-content: center;
+            flex-direction: column;
+            background-color: #fff;
+            /* background-image: url(../img/back-Basic-plan-1.webp);
+        background-repeat: no-repeat; */
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1), 0 5px 5px 0 rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            padding: 20px 30px;
+            padding-bottom: 40px;
+            margin-left: 20px;
+            width: 50%;
+            height: 250px;
+        }
+        
+        .con-Basic-plan-2 {
+            margin-top: 80px;
+        }
+        
+        .con-Basic-plan h4 {
+            font-size: 20px;
+            text-align: right;
+            margin-bottom: 10px;
+        }
+        
+        .con-Basic-plan p {
+            font-size: 17px;
+            text-align: justify;
+        }
+        
+        h2 {
+            font-weight: 900;
+            font-size: 35px;
+            color: #4D4D4D;
+        }
+        /* ---------------نمونه کار------------- */
+        
+        .container-gallery {
+            margin-top: 80px;
+        }
+        
+        .container-Work-samples {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            margin-top: 50px;
+        }
+        
+        .mySlides {
+            display: none;
+        }
+        
+        .con-Work-samples {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+        }
+        
+        img {
+            vertical-align: middle;
+        }
+        /* Position the image container (needed to position the left and right arrows) */
+        
+        .container {
+            position: relative;
+            width: 80%;
+        }
+        /* Hide the images by default */
+        
+        .mySlides {
+            display: none;
+        }
+        /* Add a pointer when hovering over the thumbnail images */
+        /* Next & previous buttons */
+        
+        .prev,
+        .next {
+            cursor: pointer;
+            position: absolute;
+            top: 40%;
+            width: auto;
+            padding: 16px;
+            margin-top: -50px;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            border-radius: 0 3px 3px 0;
+            -webkit-user-select: none;
+            user-select: none;
+        }
+        /* Position the "next button" to the right */
+        
+        .next {
+            border-radius: 3px 0 0 3px;
+            float: left;
+            left: 0;
+        }
+        /* On hover, add a black background color with a little bit see-through */
+        
+        .prev:hover,
+        .next:hover {
+            background-color: rgba(90, 90, 90, 0.8);
+        }
+        /* Number text (1/3 etc) */
+        
+        .numbertext {
+            color: #535353;
+            font-size: 12px;
+            padding: 8px 12px;
+            position: absolute;
+            top: 0;
+        }
+        /* Container for image text */
+        
+        .caption-container {
+            text-align: center;
+            background-color: #ffbf00;
+            padding: 30px 16px;
+            color: white;
+        }
+        /*--------------------------------------------------------------
+تماس با ما
+--------------------------------------------------------------*/
+        
+        .about-us {
+            background-color: #c1c1c1;
+            padding: 50px 0px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+        }
+        
+        .container-about {
+            width: 50%;
+        }
+        
+        #con-contact {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        .con-about-2 {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            text-align: center;
+            width: 100%;
+            height: 200px;
+        }
+        
+        .titel-contact {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-align: right;
+        }
+        
+        .contact-con {
+            display: flex;
+            justify-content: right;
+            align-items: center;
+            text-align: left;
+            margin: 20px 0;
+            font-weight: 600;
+            color: #242424;
+        }
+        
+        .contact-con p {
+            color: #242424;
+            text-align: right;
+            line-height: normal;
+        }
+        /* #link-ferst {
+        margin-left: 50px;
+    } */
+        
+        .icon-contact {
+            width: 18px;
+            margin-left: 10px;
+        }
+        
+        .icon-contact-2 {
+            width: 22px;
+            margin-left: 0;
+        }
+        
+        .con-form {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            width: 100%;
+        }
+        
+        .social {
+            margin-top: 0;
+            margin-right: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+            width: 20%;
+        }
+        
+        .con-social {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            flex-wrap: nowrap
+        }
+        
+        #link-ferst {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            margin-left: 50px;
+        }
+        
+        .titel-social {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-align: right;
+            color: #242424;
+        }
+        
+        .logo-footer {
+            width: 90%;
+        }
+        /*--------------------------------------------------------------
+بنر شروع کنید
+--------------------------------------------------------------*/
+        
+        .container-banner-start {
+            width: 100%;
+            margin-top: 100px;
+        }
+        
+        .con-banner-start {
+            width: 100%;
+        }
+        
+        .banner-start {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-items: center;
+        }
+        
+        .banner-start img {
+            width: 100%;
+            position: relative;
+            ;
+        }
+        
+        .con-text-banner {
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        
+        .con-text-banner h4 {
+            color: #000;
+            font-size: 40px;
+            font-weight: 900;
+            text-align: center;
+        }
+        
+        .con-text-banner p {
+            color: #000;
+            font-size: 20px;
+            font-weight: 600;
+            text-align: justify;
+            width: 52%;
+            margin-top: 20px;
+        }
+        /*--------------------------------------------------------------
+صفحه درباره ماو  تماس 
+--------------------------------------------------------------*/
+        /* ------------بخش درباره ما---------- */
+        
+        #container-title-p-about {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            align-content: center;
+            margin-top: 100px;
+        }
+        
+        .con-title-p-about {
+            width: 50%;
+        }
+        
+        .con-title-p-about h1 {
+            font-weight: 900;
+            font-size: 50px;
+            color: #4D4D4D;
+        }
+        
+        .con-title-p-about h2 {
+            font-size: 30px;
+        }
+        
+        .con-title-p-about p {
+            text-align: justify;
+        }
+        
+        .con-img-title-p-about {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            align-content: center;
+            flex-direction: column;
+            /* margin-top: 20px; */
+            width: 50%;
+            height: 500px;
+        }
+        
+        .bak-yallow-p-about {
+            background-color: #ffbf00;
+            width: 50%;
+            height: 100%;
+            position: relative;
+        }
+        
+        .img-part-title-p-about {
+            z-index: 25;
+            /* margin-top: 100px; */
+            width: 70%;
+        }
+        
+        .img-part-title-2-p-about {
+            z-index: 20;
+            position: absolute;
+            margin-top: 400px;
+            margin-left: 50px;
+            width: 35%;
+        }
+        /* ------------بخش بنر --------- */
+        
+        .container-tab-icon-p-about {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            align-content: center;
+            margin-top: 120px;
+            margin-bottom: 50px;
+            padding: 40px 40px;
+            box-shadow: 0 1px 9px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+            background-color: #FFBF00;
+            opacity: 1;
+            background-image: radial-gradient(#e5ab00 0.75px, transparent 0.75px), radial-gradient(#e5ab00 0.75px, #FFBF00 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+        }
+        
+        .con-tab-icon-p-about {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            flex-direction: column;
+        }
+        
+        .con-tab-icon-p-about p {
+            color: #999;
+            margin-top: 10px;
+            text-align: center;
+        }
+        
+        .con-p-about {
+            width: 50%;
+        }
+        
+        .con-p-about p {
+            margin-bottom: 20px;
+        }
+        
+        .button-2 {
+            width: 40%;
+        }
+        
+        .button-2 p {
+            background-color: #ffffff;
+            padding: 4px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 18px;
+            font-family: iransansxv;
+            font-weight: 700;
+            float: left;
+            /* margin-top: 15px; */
+        }
+        
+        .titel-contact-banner-p-about {
+            font-size: 27px;
+            font-weight: 800;
+            margin-left: 20px;
+        }
+        
+        .container-form {
+            margin-bottom: 100px;
+                display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+        }

@@ -1,0 +1,323 @@
+/*---------------------------------------------------
+        Responsive
+-----------------------------------------------------*/
+@media screen and (max-width: 1700px) {
+
+    header {
+        width: 30%;
+
+    }
+
+}
+
+@media screen and (max-width: 1300px) {
+
+    header {
+        display: none;
+
+    }
+    #con-menu-2 {
+        display: block;
+        margin: 50px 30px 0 0;
+     }
+    .img-yavar {
+      margin-top: -50px;
+     }
+}
+
+@media screen and (max-width: 1200px) {
+
+
+
+
+}
+
+@media screen and (max-width: 992px) {
+
+    .titel-5 {
+        width: 85%;
+    }
+
+    #con-Educational {
+        width: 85%;
+    }
+
+    .con-work {
+        width: 85%;
+    }
+
+    .img-chart-skills {
+        width: 85%;
+    }
+
+    .con-Skill-Bar {
+        width: 85%;
+    }
+
+    .part-gallery {
+        width: 85%;
+    }
+
+    .line-page-2 {
+        width: 85%;
+    }
+
+    .con-page-6 {
+        width: 85%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .container-form {
+
+        margin-right: 0;
+    }
+
+    .con-form {
+        flex-direction: column;
+    }
+
+    .part-contact {
+        width: 100%;
+    }
+
+    #con-contact {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        height: 220px;
+    }
+
+    .social {
+        margin-top: 0;
+        margin-right: 0px;
+
+    }
+
+    .icon-contact-2 {
+        margin-left: 0;
+    }
+
+
+    #res-n-e {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .con-input-2 {
+        margin-right: 0;
+    }
+
+}
+
+
+@media screen and (max-width: 680px) {
+    .Bar-1 {
+        margin-left: 40px;
+    }
+
+    .res-Educational {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        align-content: center;
+        width: 100%;
+
+    }
+
+    #con-Educational {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 80%;
+    }
+
+    #con-Educational ul {
+        margin-bottom: 20px;
+    }
+
+}
+
+@media screen and (max-width: 576px) {
+
+    .img-yavar {
+        width: 250px;
+        transform: translateX(25px);
+    }
+
+    .titel-1 {
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+
+    .titel-2 {
+        font-size: 15px;
+    }
+
+    .con-2-page-1 {
+        margin-top: -70px;
+    }
+
+    .titel-3 {
+        font-size: 30px;
+        color: #4D4D4D;
+        z-index: 2;
+        margin-top: 70px;
+        font-family: m_Kalameh;
+    }
+
+    .titel-4 {
+        font-size: 30px;
+        margin-top: -50px;
+    }
+
+    .title-Educational {
+        font-size: 30px;
+    }
+
+    .title-Educational-2 {
+        font-size: 30px;
+        margin-top: -72px;
+    }
+
+    .titel-contact-1 {
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+
+    .line-page-2 {
+        width: 85%;
+        margin: 20px 0 10px 0;
+    }
+
+
+    .m-Year {
+        width: 50%;
+    }
+
+    .m-Year p {
+        font-size: 16px;
+    }
+
+    .text-zinoo {
+        font-size: 16px;
+        text-align: justify;
+    }
+
+    .title-work {
+        font-size: 30px;
+
+    }
+
+    .title-work-2 {
+        font-size: 30px;
+        margin-top: -75px;
+    }
+
+    .p-Skill-Bar p {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .skills {
+        padding: 7px 0;
+    }
+
+    #con-contact {
+        width: 100%;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-start;
+        height: 370px;
+       
+
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+
+
+    .titel-3 {
+        font-size: 30px;
+        margin-top: 40px;
+    }
+
+    .titel-4 {
+        font-size: 30px;
+        margin-top: -50px;
+    }
+
+    #con-Educational {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 95%;
+    }
+
+    #con-menu-2 {
+        margin: 50px 10px 0 0;
+    }
+
+    .icon-menu-2 {
+        width: 30px;
+    }
+
+    #con-contact {
+        padding: 40px 50px;
+    }
+    .titel-contact-1 {
+        font-size: 18px;
+    }
+
+    .skills {
+        padding: 5px 0;
+    }
+    
+    .p-Skill-Bar p {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+}
+
+
+@media screen and (max-width: 350px) {
+
+
+    .con-work {
+        width: 95%;
+    }
+
+    .p-Skill-Bar p {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .skills {
+        padding: 6px 0;
+    }
+
+    .titel-contact-1 {
+        font-size: 16px;
+    }
+
+    #email-yavar {
+        font-size: 14px;
+    }
+
+    .container-form {
+
+        padding: 40px 10px;
+
+    }
+
+    #con-menu-2 {
+        margin: 30px 8px 0 0;
+    }
+
+    #con-contact {
+        padding: 40px 20px;
+    }
+
+}

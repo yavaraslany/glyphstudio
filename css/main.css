@@ -1,0 +1,368 @@
+    /*---------------------------------------------------
+        Responsive
+-----------------------------------------------------*/
+    
+    @media screen and (max-width: 1600px) {
+        .con-Basic-plan p {
+            font-size: 14px;
+            text-align: justify;
+        }
+    }
+    
+    @media screen and (max-width: 1300px) {
+        .con-title p {
+            font-size: 16px;
+        }
+        .img-part-title-p-about {
+            width: 90%;
+        }
+        #about-page-p-about {
+            width: 80%;
+        }
+    }
+    
+    @media screen and (max-width: 1200px) {
+        main {
+            width: 70%;
+        }
+        .img-part-title {
+            margin-top: 20px;
+            width: 80%;
+        }
+        .con-header {
+            width: 70%;
+        }
+        .container-about {
+            width: 70%;
+        }
+        .con-title h1 {
+            font-size: 30px;
+        }
+        .con-title-p-about h1 {
+            font-size: 30px;
+        }
+        .con-title h2 {
+            font-size: 20px;
+        }
+        .con-title-p-about h2 {
+            font-size: 20px;
+        }
+        .container-tab-icon {
+            margin-top: 60px;
+        }
+        .con-text-banner h4 {
+            font-size: 30px;
+        }
+        .con-text-banner p {
+            font-size: 15px;
+        }
+    }
+    
+    @media screen and (max-width: 992px) {
+        .container-tab-icon {
+            margin-top: 20px;
+        }
+        .con-Basic-plan h4 {
+            font-size: 14px;
+        }
+        .con-Basic-plan p {
+            font-size: 12px;
+        }
+        .img-part-title {
+            width: 90%;
+        }
+        .img-part-about {
+            width: 90%;
+        }
+        .con-text-banner h4 {
+            font-size: 20px;
+        }
+        .con-text-banner p {
+            font-size: 13px;
+            margin-top: 10px;
+        }
+        .con-title p {
+            font-size: 13px;
+        }
+        .con-about p {
+            font-size: 13px;
+        }
+        .con-Support p {
+            font-size: 13px;
+        }
+        h2 {
+            font-size: 25px;
+        }
+        .con-Support h2 {
+            font-size: 25px;
+        }
+        .con-about h2 {
+            font-size: 25px;
+        }
+    }
+    
+    @media screen and (max-width: 768px) {
+        .con-header ul {
+            display: none;
+        }
+        .con-about-2 {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-direction: column;
+            text-align: center;
+            width: 90%;
+            height: 100%;
+        }
+        .about-us {
+            padding: 20px 0px;
+        }
+        .con-social {
+            flex-wrap: nowrap;
+        }
+        .con-header {
+            width: 80%;
+            justify-content: space-between;
+            display: flex;
+            flex-direction: row-reverse;
+        }
+        .icon-menu-ham {
+            display: inline-block !important;
+        }
+        .icon-menu-2 {
+            width: 30px;
+        }
+        #con-menu-2 {
+            display: block;
+        }
+        .titel-contact-banner-p-about {
+            font-size: 22px;
+        }
+        .button-2 p {
+            font-size: 15px;
+        }
+    }
+    
+    @media screen and (max-width: 680px) {
+        main {
+            width: 90%;
+        }
+        #about-page-p-about {
+            width: 90%;
+        }
+        .container-about {
+            width: 90%;
+        }
+        .container-tab-icon {
+            margin-top: 10px;
+        }
+        .con-Basic-plan {
+            height: 300px;
+        }
+        .con-text-banner h4 {
+            font-size: 20px;
+        }
+        .con-text-banner p {
+            font-size: 13px;
+            margin-top: 10px;
+        }
+        .container-banner-start {
+            height: 150px;
+        }
+        .banner-start img {
+            height: 150px;
+        }
+        .contact-con {
+            display: flex;
+            justify-content: right;
+            align-items: center;
+            text-align: left;
+            margin: 0px 0px 10px 0px;
+            font-weight: 600;
+            color: #242424;
+        }
+        .titel-social {
+            margin-bottom: 10px;
+            margin-top: 20px;
+        }
+        .social {
+            margin-top: 20px;
+            margin-right: 0px;
+            height: 100%;
+            width: 20%;
+        }
+        .logo-footer {
+            width: 100px;
+            margin-bottom: 15px;
+        }
+        .icon-contact {
+            width: 17px;
+            margin-left: 20px;
+        }
+        #container-title-p-about {
+            flex-direction: column-reverse;
+            margin-top: 24px;
+        }
+        .con-title-p-about {
+            width: 90%;
+        }
+        .con-img-title-p-about {
+            width: 90%;
+            align-items: center;
+        }
+        .img-part-title-p-about {
+            width: 70%;
+            margin-bottom: 20px;
+        }
+        .container-tab-icon-p-about {
+            flex-direction: column;
+            margin-top: 50px;
+        }
+        .titel-contact-banner-p-about {
+            font-size: 18px;
+        }
+        .titel-contact-banner-p-about {
+            margin-left: 0;
+            text-align: center;
+        }
+        .button-2 {
+            width: 100%;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            align-content: center;
+            margin-top: 20px;
+        }
+    }
+    
+    @media screen and (max-width: 576px) {}
+    
+    @media screen and (max-width: 480px) {
+        .Basic-plan {
+            flex-direction: column;
+            margin-top: 0;
+        }
+        .con-Basic-plan {
+            margin-bottom: 20px;
+            width: 80%;
+            margin-left: 0;
+        }
+        .con-Basic-plan {
+            height: 200px;
+        }
+        .con-title h1 {
+            font-size: 26px;
+        }
+        .con-title h2 {
+            font-size: 13px;
+        }
+        .titel-social {
+            font-size: 16px;
+        }
+        .contact-con p {
+            font-size: 13px;
+        }
+        #link-ferst {
+            margin-left: 10px;
+        }
+        #container-title {
+            flex-direction: column;
+            margin-top: 30px;
+        }
+        .con-title {
+            width: 90%;
+        }
+        .con-img-title {
+            margin-top: 10px;
+            width: 90%;
+            height: auto;
+            justify-content: flex-start;
+            align-items: center;
+            align-content: center;
+            flex-direction: column;
+        }
+        .container-tab-icon {
+            flex-direction: column;
+            width: 70%;
+        }
+        .img-part-title {
+            width: 95%;
+        }
+        .con-tab-icon p {
+            margin-bottom: 20px;
+            margin-top: 5px;
+        }
+        #container-about {
+            flex-direction: column;
+        }
+        .con-img-about {
+            width: 95%;
+            align-items: center;
+        }
+        .img-part-about {
+            margin-left: 0px;
+        }
+        .con-about {
+            width: 90%;
+            margin-top: 30px;
+        }
+        #container-about {
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+        #container-Support {
+            margin-top: 50px;
+            margin-bottom: 30px;
+            flex-direction: column-reverse;
+        }
+        .con-Support {
+            width: 90%;
+        }
+        .con-img-Support {
+            width: 90%;
+            align-items: center;
+        }
+        .img-part-Support {
+            z-index: 25;
+            margin-right: 0;
+            width: 95%;
+            margin-bottom: 30px;
+        }
+        .container-Basic-plan {
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+        .container-Basic-plan h2 {
+            margin-bottom: 20px;
+        }
+        .container-gallery {
+            margin-top: 50px;
+            width: 95%;
+        }
+        .container-Work-samples {
+            margin-top: 20px;
+        }
+        .container {
+            position: relative;
+            width: 100%;
+        }
+        .container-banner-start {
+            margin-top: 50px;
+        }
+        .tab-icon {
+            display: flex;
+            align-content: center;
+            justify-content: center;
+            align-items: center;
+        }
+        .container-tab-icon {
+            margin-top: 30px;
+        }
+        .icon-menu-2 {
+            width: 30px;
+        }
+        .img-part-title-p-about {
+            width: 100%;
+        }
+    }
