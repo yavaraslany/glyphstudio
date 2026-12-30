@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://www.glyphstudio.ir/css/style.css">
-    <link rel="stylesheet" href="https://www.glyphstudio.ir/css/main.css">
+    <link rel="stylesheet" href="https://glyphstudio.ir/css/style.css">
+    <link rel="stylesheet" href="https://glyphstudio.ir/css/main.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
     
-     <link rel="icon" type="image/x-icon" href="https://www.glyphstudio.ir/img/favicon.webp">
+     <link rel="icon" type="image/x-icon" href="https://glyphstudio.ir/img/favicon.webp">
      
      <script type="text/javascript" src="./form/js.js"></script>
 <link rel="stylesheet" href="./form/style.css" type="text/css" />
@@ -21,19 +21,19 @@
     <div class="con-header">
         <ul>
             <ul>
-            <li><a href="https://www.glyphstudio.ir/">صفحه نخست</a></li>
-            <li><a href="https://www.glyphstudio.ir/#Basic-plan">
+            <li><a href="https://glyphstudio.ir/">صفحه نخست</a></li>
+            <li><a href="https://glyphstudio.ir/#Basic-plan">
                خدمات
             </a></li>
-            <li><a href="https://www.glyphstudio.ir/contact/#container-form">تماس باما</a></li>
-            <li><a href="https://www.glyphstudio.ir/contact/">درباره ما</a></li>
+            <li><a href="https://glyphstudio.ir/contact/#container-form">تماس باما</a></li>
+            <li><a href="https://glyphstudio.ir/contact/">درباره ما</a></li>
           </ul>
 
         </ul>
 
-        <img class="logo-header" src="https://www.glyphstudio.ir//img/logo-plyph.webp" alt="">
+        <img class="logo-header" src="https://glyphstudio.ir//img/logo-plyph.webp" alt="">
         <div id="con-menu-2">
-            <img class="icon-menu-2 icon-menu-ham" onclick="openNav()" src="https://www.glyphstudio.ir/cv/img/icon-menu-2.png" alt="">
+            <img class="icon-menu-2 icon-menu-ham" onclick="openNav()" src="https://glyphstudio.ir/cv/img/icon-menu-2.png" alt="">
         </div>
     </div>
 
@@ -46,27 +46,27 @@
         <a href="javascript:void(0)" class="closebtn btn-close-menu" onclick="closeNav()">×</a>
 
         <ul id="calc_menu" class="overlay-content">
-            <a href="https://www.glyphstudio.ir/">
+            <a href="https://glyphstudio.ir/">
                 <div class="line-overlay-2">
                     <li class="calc-title-2" value="bmi" onclick="closeNav()">صفحه نخست</li>
                 </div>
             </a>
-            <a href="https://www.glyphstudio.ir/#Basic-plan">
+            <a href="https://glyphstudio.ir/#Basic-plan">
                 <div class="line-overlay-2">
                     <li class="calc-title-2" value="fat" onclick="closeNav()">خدمات</li>
                 </div>
             </a>
-            <a href="https://www.glyphstudio.ir/#gallry">
+            <a href="https://glyphstudio.ir/#gallry">
                 <div class="line-overlay-2">
                     <li class="calc-title-2" value="bmr" onclick="closeNav()">گالری</li>
                 </div>
             </a>
-            <a href="https://www.glyphstudio.ir/contact/#container-form">
+            <a href="https://glyphstudio.ir/contact/#container-form">
                 <div class="line-overlay-2">
                     <li class="calc-title-2" value="water" onclick="closeNav()">تماس با ما</li>
                 </div>
             </a>
-            <a href="https://www.glyphstudio.ir/contact/">
+            <a href="https://glyphstudio.ir/contact/">
                 <div class="line-overlay-2">
                     <li class="calc-title-2" value="sk" onclick="closeNav()">درباره ما</li>
                 </div>
@@ -95,7 +95,7 @@
             </div>
 
             <div class="con-img-title-p-about">
-                <img class="img-part-title-p-about" src="https://www.glyphstudio.ir//img/img-page-about.webp" alt="">
+                <img class="img-part-title-p-about" src="https://glyphstudio.ir//img/img-page-about.webp" alt="">
             </div>
 
         </section>
@@ -197,22 +197,22 @@ echo "$message";
                         <p class="titel-social">دسترسی سریع</p>
                         <ul>
                             <!-- <li class="contact-con">-->
-                            <!--    <a href="https://www.glyphstudio.ir/">-->
+                            <!--    <a href="https://glyphstudio.ir/">-->
                             <!--        <p>صفحه نخست</p>-->
                             <!--    </a>-->
                             <!--</li>-->
                             <li class="contact-con">
-                                <a href="https://www.glyphstudio.ir/#Basic-plan">
+                                <a href="https://glyphstudio.ir/#Basic-plan">
                                     <p>خدمات</p>
                                 </a>
                             </li>
                             <li class="contact-con">
-                                <a href="https://www.glyphstudio.ir/contact/#container-form">
+                                <a href="https://glyphstudio.ir/contact/#container-form">
                                     <p>تماس با ما</p>
                                 </a>
                             </li>
                             <li class="contact-con">
-                                <a href="https://www.glyphstudio.ir/contact/">
+                                <a href="https://glyphstudio.ir/contact/">
                                     <p>درباره ما</p>
                                 </a>
                             </li>
@@ -223,17 +223,17 @@ echo "$message";
                     <div id="con-contact">
                         <p class="titel-social">راه های ارتباطی</p>
                         <ul id="contact">
-                            <li class="contact-con hover-2"><img class="icon-contact hover-2" src="https://www.glyphstudio.ir/cv/img/icon-phone-2.png" alt="">
+                            <li class="contact-con hover-2"><img class="icon-contact hover-2" src="https://glyphstudio.ir/cv/img/icon-phone-2.png" alt="">
                                 <a href="tel:09375639911" target="_blank">
                                     <p class="hover-2">9911 563 0937</p>
                                 </a>
                             </li>
-                            <li class="contact-con"><img class="icon-contact hover-2" src="https://www.glyphstudio.ir/cv/img/icon-email-2.png" alt="">
+                            <li class="contact-con"><img class="icon-contact hover-2" src="https://glyphstudio.ir/cv/img/icon-email-2.png" alt="">
                                 <a href="mailto:yavaraslany@gmail.com" target="_blank">
                                     <p class="hover-2" id="email-yavar">Info@glyphstudio.com</p>
                                 </a>
                             </li>
-                            <li class="contact-con"><img class="icon-contact hover-2" src="https://www.glyphstudio.ir/cv/img/icon-location.png" alt="">
+                            <li class="contact-con"><img class="icon-contact hover-2" src="https://glyphstudio.ir/cv/img/icon-location.png" alt="">
                                 <a href="https://maps.app.goo.gl/YpHn9oQsmfg5FfT29" target="_blank">
                                     <p class="hover-2">سنندج-شهرک بهاران-کوچه گلستان اول-پلاک 15</p>
                                 </a>
@@ -246,19 +246,19 @@ echo "$message";
                         <a href=""><img class="logo-footer" src="../img/logo-plyph-footer.webp" alt=""></a>
                         <ul class="con-social">
                             <li class="contact-con">
-                                <a href="https://www.instagram.com/glyph.studioo?igsh=ZTBnMGxuZTBxdzI3" target="_blank"><img class="icon-contact hover-3" src="https://www.glyphstudio.ir/cv/img/icon-instagram-2.png" alt="">
+                                <a href="https://www.instagram.com/glyph.studioo?igsh=ZTBnMGxuZTBxdzI3" target="_blank"><img class="icon-contact hover-3" src="https://glyphstudio.ir/cv/img/icon-instagram-2.png" alt="">
                                 </a>
                             </li>
                             <li class="contact-con">
-                                <a href="https://www.pinterest.de/yavaraslany/" target="_blank"><img class="icon-contact hover-3" src="https://www.glyphstudio.ir/cv/img/icon-pintrest.png" alt="">
+                                <a href="https://www.pinterest.de/yavaraslany/" target="_blank"><img class="icon-contact hover-3" src="https://glyphstudio.ir/cv/img/icon-pintrest.png" alt="">
                                 </a>
                             </li>
                             <li class="contact-con">
-                                <a href="tel:09375639911" target="_blank"><img class="icon-contact hover-3" src="https://www.glyphstudio.ir/cv/img/icon-whatsapp.png" alt="">
+                                <a href="tel:09375639911" target="_blank"><img class="icon-contact hover-3" src="https://glyphstudio.ir/cv/img/icon-whatsapp.png" alt="">
                                 </a>
                             </li>
                             <li class="contact-con">
-                                <a href="https://www.t.me/glyphstudi/" target="_blank"><img class="icon-contact hover-3" src="https://www.glyphstudio.ir/cv/img/icon-telagram.png" alt="">
+                                <a href="https://www.t.me/glyphstudi/" target="_blank"><img class="icon-contact hover-3" src="https://glyphstudio.ir/cv/img/icon-telagram.png" alt="">
                                 </a>
                             </li>
                         </ul>
