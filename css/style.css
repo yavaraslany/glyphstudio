@@ -1,8 +1,8 @@
 @font-face {
     font-family: 'iransansxv';
-    src: url('https://www.glyphstudio.ir/fonts/IRANSansXV.woff') format('woff-variations'),
+    src: url('https://glyphstudio.ir/fonts/IRANSansXV.woff') format('woff-variations'),
     /* will be the standard and works in Safari now */
-    url('https://www.glyphstudio.ir/fonts/IRANSansXV.woff') format('woff');
+    url('https://glyphstudio.ir/fonts/IRANSansXV.woff') format('woff');
     /* for the other supporting browsers */
     font-weight: 100 1000;
     font-display: fallback;
@@ -11,11 +11,11 @@
 
 @font-face {
     font-family: iransansx;
-    src: url('https://www.glyphstudio.ir/fonts/IRANSansX-Regular.woff.woff') format('woff');
+    src: url('https://glyphstudio.ir/fonts/IRANSansX-Regular.woff.woff') format('woff');
 }
 @font-face {
     font-family: iransansx;
-    src: url('https://www.glyphstudio.ir/fonts/IRANSansX-Bold.woff') format('woff');
+    src: url('https://glyphstudio.ir/fonts/IRANSansX-Bold.woff') format('woff');
     font-weight: 700;
 }
         
