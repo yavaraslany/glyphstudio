@@ -366,3 +366,14 @@
             width: 100%;
         }
     }
+
+/* Small mobile banner height */
+@media screen and (max-width: 360px) {
+    .container-banner-start {
+        height: 180px;
+    }
+
+    .banner-start img {
+        height: 180px;
+    }
+}
