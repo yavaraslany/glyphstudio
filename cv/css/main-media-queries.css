@@ -284,6 +284,10 @@
 
 @media screen and (max-width: 350px) {
 
+    .page-1 {
+        padding-top: 80px;
+    }
+
 
     .con-work {
         width: 95%;
