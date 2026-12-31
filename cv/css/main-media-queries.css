@@ -316,6 +316,11 @@
         margin: 30px 8px 0 0;
     }
 
+    /* Keep the profile image from overlapping the hamburger icon */
+    .img-yavar {
+        margin-top: -30px;
+    }
+
     #con-contact {
         padding: 40px 20px;
     }
